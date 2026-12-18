@@ -424,3 +424,19 @@ iframe {
 .description h2 {
   font-size: 24pt;
 }
+
+.info p,
+.role p {
+    width: fit-content;
+    padding: 7px 12px;
+    border-radius: 30px;
+    margin: 5px 0;
+}
+
+.info p {
+    background-color: #FAD5D9;
+}
+
+.role p {
+    background-color: #F18491;
+}

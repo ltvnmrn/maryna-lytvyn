@@ -70,16 +70,6 @@
   border-color: #D1233B;
 }
 
-::selection {
-  background: #e0e0e0;
-  color: #000;
-}
-
-::-moz-selection {
-  background: #e0e0e0;
-  color: #000;
-}
-
 body {
   font-family: Arial, sans-serif;
   font-size: 12pt;
@@ -410,4 +400,14 @@ iframe {
     width: 100%;
     max-width: 100%;
   }
+}
+
+::selection {
+  background: #e0e0e0;
+  color: #000;
+}
+
+::-moz-selection {
+  background: #e0e0e0;
+  color: #000;
 }

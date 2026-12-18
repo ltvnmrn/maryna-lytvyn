@@ -411,3 +411,16 @@ iframe {
   background: #e0e0e0;
   color: #000;
 }
+
+.description {
+  display: block;
+  width: 100%;
+  margin-top: 80px;
+  margin-left: 80px;
+  margin-right: 100px;
+  box-sizing: border-box;
+}
+
+.description h2 {
+  font-size: 24pt;
+}

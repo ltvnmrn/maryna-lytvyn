@@ -423,7 +423,10 @@ iframe {
 
 .description h2 {
   font-size: 24pt;
-  text-align: justify;
+}
+
+.description p {
+    text-align: justify;
 }
 
 .info p,

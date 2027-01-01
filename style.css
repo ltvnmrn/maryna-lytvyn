@@ -144,12 +144,20 @@ h1 {
   font-family: Momo Trust Display;
   font-size: 34pt;
   margin-top: 0px;
+  margin-bottom:  5px;
 }
 
 h2 {
   font-family: Momo Trust Display;
   font-size: 12pt;
   margin-bottom: 0px;
+}
+
+.title h2{
+  font-family: Momo Trust Display;
+  font-size: 12pt;
+  margin-top: 0;
+  margin-bottom: 40px;
 }
 
 p {
